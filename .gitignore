@@ -1,4 +1,7 @@
 __pycache__/
 *.pyc
 .vscode/
+
+# Los CSV no se suben, salvo los datos de práctica de cada día
 *.csv
+!dia_*/data/*.csv

@@ -1,0 +1,8 @@
+local,visitante,gl,gv
+Leones,Halcones,2,1
+Toros,Pumas,0,0
+Halcones,Toros,3,1
+Pumas,Leones,1,1
+Leones,Toros,2,0
+Pumas,Halcones,0,2
+Aguilas,Reptiles,2,2
